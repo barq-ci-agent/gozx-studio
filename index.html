@@ -325,8 +325,8 @@ main, #lib { max-width: 560px; margin: 0 auto; }
 
     <div class="card">
       <div class="seg" id="seg">
-        <button class="on" data-set="mine">هاشتاجات لبراندك</button>
-        <button data-set="global">أقوى 5 في العالم</button>
+        <button class="on" data-set="global">أقوى 5 في العالم</button>
+        <button data-set="mine">هاشتاجات براندك</button>
       </div>
       <div id="tags" class="tags"></div>
       <button class="wide" id="copyTags">انسخ الخمسة</button>
@@ -345,7 +345,7 @@ main, #lib { max-width: 560px; margin: 0 auto; }
   </section>
 
   <button id="realbtn" class="link">أمثلة حقيقية (24 بوست فوق مليون)</button>
-  <button id="libbtn" class="link">مكتبة الهوكات (136)</button>
+  <button id="libbtn" class="link">مكتبة الهوكات (130)</button>
   <p class="steps">١ اختار نوع البوست من فوق &nbsp;•&nbsp; ٢ دوس «هات بوست جديد» &nbsp;•&nbsp; ٣ انسخ الهوك والهاشتاجات</p>
   <p class="fine">مفيش هاشتاج بيضمن الإكسبلور. دي أقوى التركيبات، والباقي شغل الصورة والهوك والفيديو. أرقام الهاشتاجات مقروءة من إنستجرام نفسه.</p>
 </main>
@@ -377,7 +377,7 @@ const $ = (s) => document.querySelector(s);
 const rnd = (a) => a[Math.floor(Math.random() * a.length)];
 
 let cat = "الكل";
-let set = "mine";
+let set = "global";
 let lastHook = "";
 
 // ---- شيبس الأنواع ----
